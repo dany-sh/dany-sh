@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/danielshayesteh/"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
+  <a href="#ai-case-studies">AI demos</a> &nbsp; · &nbsp;
   <a href="#selected-work">Selected work</a> &nbsp; · &nbsp;
   <a href="#tech-stack">Tech stack</a> &nbsp; · &nbsp;
   <a href="#github-stats">GitHub stats</a>
@@ -20,6 +21,21 @@ I’m Daniel, a **solutions engineer and architect** based in Santa Monica, Cali
 My favorite part of **forward deployed engineering (FDE)** is sitting with the person who actually uses the software. At Dalet, that often meant an editor on a deadline. An API could report success while the video was still missing. I built checks that followed the file all the way to its destination.
 
 These days I’m building a **real-time conversational AI assistant** on macOS. After hours, I make an iPhone game about traffic. Living in LA gives me plenty of material.
+
+## AI case studies
+
+**What happens when the next question arrives before the last answer is ready?** I built a replay workflow to test that race in a real-time conversational assistant.
+
+[![A scripted conversation about duplicate orders, followed by a more specific question about two workers](case-studies/conversation.gif)](case-studies/conversation.md)
+
+| Project | Engineering question |
+| --- | --- |
+| [Conversational AI](case-studies/conversation.md) | How do I keep a late answer from replacing the current one? |
+| [Model evaluation](case-studies/benchmark.md) | Which model feels fast when the slowest requests matter? |
+| [Agent action review](case-studies/agent.md) | What if an agent tries to send a message I only asked it to draft? |
+| [Research with citations](case-studies/research.md) | Does the source support the whole claim? |
+
+<sub>Each case study includes a GIF and a still image. The first two use real interfaces with synthetic data. The last two are illustrated examples.</sub>
 
 ## Selected work
 
@@ -34,11 +50,9 @@ These days I’m building a **real-time conversational AI assistant** on macOS. 
 
 Both repositories are archived engineering showcases.
 
-### On my workbench
+### After hours
 
-- **Real-time conversational AI assistant** · I combine live transcription with keyword and embedding search over local documents. I replay conversations to catch timing bugs, like a late answer replacing one for a newer question.
-- **You Are Traffic** · An iPhone game about designing a city and untangling the traffic you create. I’m experimenting with puzzles that let players plan individual cars’ routes through busy intersections.
-- **Agent evaluation** · I built a prototype to check a model’s proposed actions against the choices it was allowed to make and inspect the evidence behind each decision.
+**You Are Traffic** is an iPhone game about designing a city and untangling the traffic you create. I’m experimenting with puzzles that let players plan individual cars’ routes through busy intersections.
 
 ## Customer work in the field
 
